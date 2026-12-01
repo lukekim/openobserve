@@ -187,7 +187,7 @@ argon2 = { version = "0.5", features = ["alloc", "password-hash"] }
 async-trait = "0.1"
 async-recursion = "1.0"
 aws-config = "0.56.1"
-aws-sdk-dynamodb = "0.30.0"
+aws-sdk-dynamodb = "1.63.0"
 base64 = "0.21"
 bytes = "1.4"
 byteorder = "1.4.3"
@@ -200,7 +200,7 @@ arrow = { version = "50.0.0", features = ["ipc_compression"] }
 arrow-json = "50.0.0"
 arrow-schema = { version = "50.0.0", features = ["serde"] }
 parquet = { version = "50.0.0", features = ["arrow", "async", "object_store"] }
-object_store = { version = "0.9", features = ["aws", "azure", "gcp"] }
+object_store = { version = "0.10", features = ["aws", "azure", "gcp"] }
 dotenv_config = "0.1"
 dotenvy = "0.15"
 env_logger = "0.10"
